@@ -45,10 +45,9 @@ Add your key from https://aistudio.google.com/apikey to `.env`:
 
 
 ```
+GEMINI_API_KEY = "your_key_here"
+GEMINI_MODEL = "your_model_name"
 
-GEMINI\_API\_KEY=AQ.Ab8RN6JatHT7VF71OLUlEPwdu-oQ7PovvnpgcodJ66Buql4q\_A
-
-GEMINI\_MODEL=gemini-3.5-flash-lite
 
 ```
 
